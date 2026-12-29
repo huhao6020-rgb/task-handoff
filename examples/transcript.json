@@ -1,0 +1,6 @@
+[
+  {"role": "user", "content": "会议纪要的原文保留 21 天，从导入日算。"},
+  {"role": "assistant", "content": "若还要缩短，可以考虑一周。"},
+  {"role": "user", "content": "如果改成 7 天，有哪些影响？先评估，别执行。"},
+  {"role": "user", "content": "合规复审后，期限改为 9 天，起算点照旧。"}
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目任务接续"
+  short_description: "从项目历史找回用户改过的要求，核实文件进度并接着完成任务"
+  default_prompt: "用 $task-handoff 找回这个项目上次确认的需求，检查当前代码和测试，继续未完成的工作。"
